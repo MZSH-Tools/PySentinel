@@ -1,5 +1,7 @@
 # PySentinel – 使用说明
 
+[See my plugins and tools in English on mzsh.me](https://mzsh.me/g/en/works/)
+
 [在 mzsh.me 查看我的更多插件与工具](https://mzsh.me/g/works/)
 
 > **一个离线激活 + 本机绑定的“一键加壳”解决方案**  
